@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 216 29% 12%;
+    --foreground: 0 0% 100%;
+    --card: 213 23% 17%;
+    --card-foreground: 0 0% 100%;
+    --popover: 213 23% 17%;
+    --popover-foreground: 0 0% 100%;
+
+    /* Primary (Green) */
+    --primary: 172 44% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Accent (Light Blue) */
+    --accent: 213 23% 17%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Secondary (Grey tone) */
+    --secondary: 201 8% 51%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Muted (Soft grey) */
+    --muted: 201 8% 51%;
+    --muted-foreground: 0 0% 90%;
+
+    /* Destructive (Red/Pink) */
+    --destructive: 335 85% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 213 23% 25%;
+    --input: 213 23% 25%;
+    --ring: 172 44% 55%;
+
+    --radius: 1.25rem;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(172 44% 55%), hsl(335 85% 50%));
+    --gradient-accent: linear-gradient(135deg, hsl(213 23% 17%), hsl(172 44% 55%));
+    --gradient-bg: linear-gradient(180deg, hsl(216 29% 12%), hsl(213 23% 17%));
+
+    /* Shadows */
+    --shadow-soft: 0 4px 20px hsla(172, 44%, 55%, 0.15);
+    --shadow-glow: 0 0 30px hsla(172, 44%, 55%, 0.3);
+
+    /* Sidebar */
+    --sidebar-background: 213 23% 17%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 172 44% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 201 8% 51%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 213 23% 25%;
+    --sidebar-ring: 172 44% 55%;
+
+    /* Disabled */
+    --disabled: 213 23% 25%;
+    --disabled-foreground: 201 8% 60%;
+  }
+
+  .dark {
+    --background: 216 29% 12%;
+    --foreground: 0 0% 98%;
+    --card: 213 23% 17%;
+    --card-foreground: 0 0% 98%;
+    --popover: 213 23% 17%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 172 44% 55%;
+    --primary-foreground: 0 0% 100%;
+    --accent: 213 23% 17%;
+    --accent-foreground: 0 0% 100%;
+    --secondary: 201 8% 51%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 213 23% 25%;
+    --muted-foreground: 201 8% 60%;
+    --destructive: 335 85% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 213 23% 25%;
+    --input: 213 23% 25%;
+    --ring: 172 44% 55%;
+    --disabled: 213 23% 20%;
+    --disabled-foreground: 201 8% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    min-height: 100vh;
+    background: linear-gradient(180deg, hsl(216 29% 12%), hsl(213 23% 17%));
+  }
+}
+
+@layer utilities {
+  .gradient-primary {
+    background: linear-gradient(135deg, hsl(172 44% 55%), hsl(335 85% 50%));
+  }
+
+  .gradient-accent {
+    background: linear-gradient(135deg, hsl(213 23% 17%), hsl(172 44% 55%));
+  }
+
+  .shadow-soft {
+    box-shadow: 0 4px 20px hsla(172, 44%, 55%, 0.15);
+  }
+
+  .shadow-glow {
+    box-shadow: 0 0 30px hsla(172, 44%, 55%, 0.3);
+  }
+}
